@@ -1,0 +1,54 @@
+{
+  "seed": 42,
+  "split_strategy": "chronological",
+  "models": [
+    {
+      "filename": "baseline_1_mlp_best.pt",
+      "model_name": "mlp",
+      "framework": "pytorch",
+      "input_dim": 31,
+      "params": 50305,
+      "params_million": 0.0503,
+      "size_mb": 0.2131,
+      "best_val_epoch": 15,
+      "epochs_run": 25,
+      "best_val_pr_auc": 0.88611
+    },
+    {
+      "filename": "baseline_2_resmlp_best.pt",
+      "model_name": "resmlp",
+      "framework": "pytorch",
+      "input_dim": 31,
+      "params": 105089,
+      "params_million": 0.1051,
+      "size_mb": 0.446,
+      "best_val_epoch": 5,
+      "epochs_run": 15,
+      "best_val_pr_auc": 0.877702
+    },
+    {
+      "filename": "baseline_3_cnn1d_best.pt",
+      "model_name": "cnn1d",
+      "framework": "pytorch",
+      "input_dim": 31,
+      "params": 68097,
+      "params_million": 0.0681,
+      "size_mb": 0.2801,
+      "best_val_epoch": 20,
+      "epochs_run": 30,
+      "best_val_pr_auc": 0.887559
+    },
+    {
+      "filename": "baseline_4_tabnet_best.pt",
+      "model_name": "tabnet",
+      "framework": "pytorch",
+      "input_dim": 31,
+      "params": 24278,
+      "params_million": 0.0243,
+      "size_mb": 0.1625,
+      "best_val_epoch": 19,
+      "epochs_run": 29,
+      "best_val_pr_auc": 0.504471
+    }
+  ]
+}
